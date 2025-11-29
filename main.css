@@ -1,0 +1,202 @@
+:root{
+  --bg:#f6f6f6;
+  --card-bg:#f3e6c6; /* krem */
+  --accent:#f6dd2b; /* sariq */
+  --text:#2b2b3a; /* qalin matn (sarlavha) */
+  --muted:#8d846e; /* och rang matn */
+  --navy:#2f3340; /* footer foniga yaqin */
+  --shadow: 0 10px 24px rgba(47,51,64,0.08);
+  --radius:14px;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Umumiy */
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.45;
+  font-size:16px;
+}
+
+/* Topbar/Header */
+.topbar{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:10px 14px;
+  background:var(--navy);
+  color:var(--accent);
+}
+.topbar .site-title{
+  font-weight:600;
+}
+.topbar button{
+  background:transparent;
+  border:0;
+  color:var(--accent);
+  font-size:18px;
+}
+
+/* Hero */
+.hero{
+  position:relative;
+  height:220px;
+  background-image: url(''); /* kerak bo'lsa logo yoki fon rasmi */
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.hero-overlay{
+  width:100%;
+  text-align:center;
+  padding:22px 16px;
+  background: linear-gradient(to bottom, rgba(47,51,64,0.6), rgba(47,51,64,0.6));
+  color:var(--accent);
+}
+.hero-overlay h1{
+  margin:0;
+  font-size:32px;
+  font-weight:800;
+  letter-spacing:0.5px;
+}
+.hero-overlay .subtitle{
+  margin-top:6px;
+  font-weight:600;
+  font-size:16px;
+}
+
+/* Kontent */
+.content{
+  padding:20px 16px 40px;
+}
+
+/* Section title */
+.section-title{
+  text-align:center;
+  font-size:26px;
+  color:var(--text);
+  margin:6px 0 12px;
+  font-weight:700;
+  position:relative;
+}
+.section-title::after{
+  content:"";
+  display:block;
+  height:6px;
+  width:70px;
+  background:var(--accent);
+  margin:10px auto 0;
+  border-radius:6px;
+}
+
+/* Menu karta */
+.menu-card{
+  background:var(--card-bg);
+  border-radius:16px;
+  box-shadow: var(--shadow);
+  margin:18px 0;
+  overflow:hidden;
+  position:relative;
+}
+
+.menu-card .card-top{
+  background:var(--accent);
+  height:16px;
+  border-top-left-radius:16px;
+  border-top-right-radius:16px;
+}
+
+/* Card body */
+.card-body{
+  padding:18px 18px 22px;
+  color:var(--text);
+}
+.menu-row{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+.menu-name{
+  font-weight:700;
+  font-size:18px;
+}
+.menu-price{
+  font-weight:800;
+  font-size:18px;
+}
+.menu-desc{
+  margin-top:10px;
+  color:var(--muted);
+  font-size:15px;
+  line-height:1.5;
+}
+
+/* Contact bo'lim */
+.contact-section{
+  background:var(--navy);
+  color:var(--card-bg);
+  padding:28px 18px;
+  border-radius:12px;
+  margin-top:30px;
+}
+.contact-section .section-title{
+  color:var(--accent);
+  margin-top:0;
+}
+.contact-list{
+  list-style:none;
+  padding:0;
+  margin:10px 0 0;
+}
+.contact-list li{
+  display:flex;
+  gap:10px;
+  align-items:flex-start;
+  margin:12px 0;
+  color: #d6c98a;
+}
+.contact-list i{min-width:22px; font-size:18px; color:var(--accent)}
+
+/* Footer */
+.site-footer{
+  background:var(--navy);
+  color:#cfc6b9;
+  padding:28px 18px;
+  margin-top:36px;
+}
+.footer-title{
+  font-size:20px;
+  margin:0 0 8px;
+  color:var(--card-bg);
+  position:relative;
+}
+.footer-title.yellow::after{
+  content:"";
+  display:block;
+  height:4px;
+  width:70px;
+  background:var(--accent);
+  margin-top:8px;
+  border-radius:6px;
+}
+.site-footer p{margin:8px 0}
+.social a{color:var(--accent); font-size:20px; text-decoration:none}
+hr{
+  border:0;
+  height:1px;
+  background:rgba(255,255,255,0.06);
+  margin:18px 0;
+}
+.copyright{
+  text-align:center;
+  color:rgba(255,255,255,0.45);
+  font-size:14px;
+  margin:0;
+}
